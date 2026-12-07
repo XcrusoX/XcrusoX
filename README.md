@@ -1,15 +1,30 @@
-### Sanket Dhongade (`XcrusoX`)
+# Sanket Dhongade (`XcrusoX`)
 
-Writing low-level code in Rust and C++ on CachyOS Linux. Mostly messing around with `/proc`, raw POSIX syscalls, multi-threading, FMA/SIMD math, and small network/CLI tools.
+Systems programming in **Rust** and **C++** on Linux (`x86_64`), focused on networking, process/filesystem inspection, memory management, and CPU-level benchmarking.
 
-#### Repos
-- [`nerv-net-scan`](https://github.com/XcrusoX/nerv-net-scan) — multi-threaded TCP port scanner in Rust
-- [`rust-fma-bench`](https://github.com/XcrusoX/rust-fma-bench) — FMA Mandelbrot benchmark on multi-core CPUs
-- [`nerv-proc-sys`](https://github.com/XcrusoX/nerv-proc-sys) — Linux `/proc` and hardware info reader in Rust
-- [`nerv-proxy`](https://github.com/XcrusoX/nerv-proxy) — DNS interceptor / local proxy in Rust
-- [`MAGI-CAT`](https://github.com/XcrusoX/MAGI-CAT) — Unix `cat` clone using POSIX syscalls in C++
-- [`rust-hex-dump`](https://github.com/XcrusoX/rust-hex-dump) — hex/byte dump CLI in Rust
+## Rust
 
-#### Links
-- GitHub: https://github.com/XcrusoX
-- LinkedIn: https://www.linkedin.com/in/sanket-dhongade
+- **[rust-fma-bench](https://github.com/XcrusoX/rust-fma-bench)** — AVX2 / FMA Mandelbrot benchmark comparing scalar vs. vectorized throughput.
+- **[nerv-net-scan](https://github.com/XcrusoX/nerv-net-scan)** — Multi-threaded TCP port scanner built with `std::net` and `std::thread`.
+- **[nerv-proc-sys](https://github.com/XcrusoX/nerv-proc-sys)** — Linux process monitor reading `/proc` directly without external dependencies.
+- **[nerv-proxy](https://github.com/XcrusoX/nerv-proxy)** — Local DNS interceptor and UDP packet forwarder.
+- **[nerv-grep](https://github.com/XcrusoX/nerv-grep)** — Recursive byte-substring search CLI using `memmap2`.
+- **[nerv-fuzzy](https://github.com/XcrusoX/nerv-fuzzy)** — Parallelized Levenshtein edit-distance word matcher using `rayon`.
+- **[nerv-fetch](https://github.com/XcrusoX/nerv-fetch)** — Minimal terminal system diagnostics reading `/proc/cpuinfo`.
+- **[rust-hex-dump](https://github.com/XcrusoX/rust-hex-dump)** — Binary file hex/ASCII viewer.
+- **[magi-arena](https://github.com/XcrusoX/magi-arena)** — Custom bump/arena memory allocator in Rust.
+- **[magi-notes](https://github.com/XcrusoX/magi-notes)** — CLI sticky-notes manager built with `clap`.
+- **[magi-shell](https://github.com/XcrusoX/magi-shell)** — Interactive POSIX-style command shell in Rust.
+
+## C++
+
+- **[magi-alloc](https://github.com/XcrusoX/magi-alloc)** — Custom memory allocator implementation in C++.
+- **[nerv-watch](https://github.com/XcrusoX/nerv-watch)** — Linux filesystem event watcher using `sys/inotify.h` and POSIX syscalls.
+- **[magi-progress_bar](https://github.com/XcrusoX/magi-progress_bar)** — Binary file copy utility with an in-place terminal progress bar.
+- **[MAGI-CAT](https://github.com/XcrusoX/MAGI-CAT)** — File concatenation utility in C++.
+
+## Environment
+
+- **OS:** CachyOS Linux (`x86_64`)
+- **Toolchains:** Rust (`rustc` / `cargo` / `clippy`), GCC / Clang (`C++17`), POSIX / Linux kernel interfaces (`/proc`, `inotify`, raw sockets)
+- **Hardware:** AMD Ryzen 9 5950X (16C/32T) · RTX 3080 Ti
