@@ -1,21 +1,15 @@
 ### Sanket Dhongade (`XcrusoX`)
-**Systems & Low-Level Software Engineer** · Rust · C++ · Linux · Performance Engineering
 
-Building zero-dependency systems utilities, multi-threaded network tools, SIMD/FMA numerical benchmarks, and bare-metal POSIX software on Linux.
+Writing low-level code in Rust and C++ on CachyOS Linux. Mostly messing around with `/proc`, raw POSIX syscalls, multi-threading, FMA/SIMD math, and small network/CLI tools.
 
-#### Core Stack
-- **Languages:** Rust, C++ (C++17/20), Python, C, Fish
-- **Systems & Internals:** Linux (`/proc`, POSIX syscalls, eBPF), multi-threading (`rayon`, `std::thread`), SIMD/FMA vectorization, TCP/DNS networking
-- **Environment:** CachyOS Linux · Ryzen 9 5950X · Cargo / CMake / GCC / Clang
+#### Repos
+- `nerv-net-scan` — multi-threaded TCP port scanner in Rust
+- `rust-fma-bench` — FMA Mandelbrot benchmark on multi-core CPUs
+- `nerv-proc-sys` — Linux `/proc` and hardware info reader in Rust
+- `NERV_PROXY-` — DNS interceptor / local proxy in Rust
+- `MAGI-CAT` — Unix `cat` clone using POSIX syscalls in C++
+- `rust-hex-dump` — hex/byte dump CLI in Rust
 
-#### Featured Engineering Work
-- **[`nerv-net-scan`](https://github.com/XcrusoX/nerv-net-scan)** — High-concurrency, multi-threaded TCP port scanner and network diagnostic utility in Rust.
-- **[`rust-fma-bench`](https://github.com/XcrusoX/rust-fma-bench)** — Parallelized FMA-optimized Mandelbrot benchmark stress-testing multi-core throughput.
-- **[`nerv-proc-sys`](https://github.com/XcrusoX/nerv-proc-sys)** — Bare-metal Linux hardware & `/proc` telemetry monitor written in pure Rust.
-- **[`NERV_PROXY-`](https://github.com/XcrusoX/NERV_PROXY-)** — Zero-dependency DNS interceptor and local proxy server in Rust.
-- **[`MAGI-CAT`](https://github.com/XcrusoX/MAGI-CAT)** — Bare-metal Unix `cat` implementation using raw POSIX system calls in C++.
-- **[`rust-hex-dump`](https://github.com/XcrusoX/rust-hex-dump)** — Low-level byte inspector and memory hex-dump CLI utility in Rust.
-
-#### Connect
-- **GitHub:** [github.com/XcrusoX](https://github.com/XcrusoX)
-- **Location:** India (IST) · Open to Systems, C++/Rust & ML Infrastructure roles
+#### Links
+- GitHub: https://github.com/XcrusoX
+- LinkedIn: https://www.linkedin.com/in/sanket-dhongade
