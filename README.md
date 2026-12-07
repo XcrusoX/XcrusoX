@@ -1,16 +1,21 @@
-## Hi there 👋
+### Sanket Dhongade (`XcrusoX`)
+**Systems & Low-Level Software Engineer** · Rust · C++ · Linux · Performance Engineering
 
-<!--
-**XcrusoX/XcrusoX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building zero-dependency systems utilities, multi-threaded network tools, SIMD/FMA numerical benchmarks, and bare-metal POSIX software on Linux.
 
-Here are some ideas to get you started:
+#### Core Stack
+- **Languages:** Rust, C++ (C++17/20), Python, C, Fish
+- **Systems & Internals:** Linux (`/proc`, POSIX syscalls, eBPF), multi-threading (`rayon`, `std::thread`), SIMD/FMA vectorization, TCP/DNS networking
+- **Environment:** CachyOS Linux · Ryzen 9 5950X · Cargo / CMake / GCC / Clang
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Engineering Work
+- **[`nerv-net-scan`](https://github.com/XcrusoX/nerv-net-scan)** — High-concurrency, multi-threaded TCP port scanner and network diagnostic utility in Rust.
+- **[`rust-fma-bench`](https://github.com/XcrusoX/rust-fma-bench)** — Parallelized FMA-optimized Mandelbrot benchmark stress-testing multi-core throughput.
+- **[`nerv-proc-sys`](https://github.com/XcrusoX/nerv-proc-sys)** — Bare-metal Linux hardware & `/proc` telemetry monitor written in pure Rust.
+- **[`NERV_PROXY-`](https://github.com/XcrusoX/NERV_PROXY-)** — Zero-dependency DNS interceptor and local proxy server in Rust.
+- **[`MAGI-CAT`](https://github.com/XcrusoX/MAGI-CAT)** — Bare-metal Unix `cat` implementation using raw POSIX system calls in C++.
+- **[`rust-hex-dump`](https://github.com/XcrusoX/rust-hex-dump)** — Low-level byte inspector and memory hex-dump CLI utility in Rust.
+
+#### Connect
+- **GitHub:** [github.com/XcrusoX](https://github.com/XcrusoX)
+- **Location:** India (IST) · Open to Systems, C++/Rust & ML Infrastructure roles
