@@ -15,6 +15,7 @@ Systems programming in **Rust** and **C++** on Linux (`x86_64`), focused on netw
 - **[magi-arena](https://github.com/XcrusoX/magi-arena)** — Custom bump/arena memory allocator in Rust.
 - **[magi-notes](https://github.com/XcrusoX/magi-notes)** — CLI sticky-notes manager built with `clap`.
 - **[magi-shell](https://github.com/XcrusoX/magi-shell)** — Interactive POSIX-style command shell in Rust.
+- **[nerv-uring](https://github.com/XcrusoX/nerv-uring)** — Asynchronous Linux I/O engine using `io_uring` and a 128-slot buffer pool.
 
 ## C++
 
