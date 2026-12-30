@@ -11,10 +11,10 @@ Rust and C++ systems tools on Linux (`x86_64`).
 - [nerv-shell](https://github.com/XcrusoX/nerv-shell): minimal interactive POSIX-style shell
 - [nerv-net-scan](https://github.com/XcrusoX/nerv-net-scan): multithreaded TCP port scanner (`std::net`, `std::thread`)
 - [nerv-proc-sys](https://github.com/XcrusoX/nerv-proc-sys): `/proc` and `/sys` hardware/system monitor, zero deps
-- [rust-fma-bench](https://github.com/XcrusoX/rust-fma-bench): FMA-optimized Mandelbrot benchmark using `rayon`
+- [nerv-fma-bench](https://github.com/XcrusoX/nerv-fma-bench): FMA-optimized Mandelbrot benchmark using `rayon`
 - [nerv-fuzzy](https://github.com/XcrusoX/nerv-fuzzy): parallel Levenshtein matcher (`rayon`)
 - [nerv-fetch](https://github.com/XcrusoX/nerv-fetch): minimal `/proc/cpuinfo` and `/etc/os-release` fetch tool
-- [rust-hex-dump](https://github.com/XcrusoX/rust-hex-dump): hex/ASCII binary viewer
+- [nerv-hex-dump](https://github.com/XcrusoX/nerv-hex-dump): hex/ASCII binary viewer
 - [nerv-notes](https://github.com/XcrusoX/nerv-notes): JSON-backed terminal notes CLI (`clap`, `serde_json`)
 
 ## C++
